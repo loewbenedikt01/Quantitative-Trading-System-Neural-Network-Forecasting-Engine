@@ -1,0 +1,119 @@
+# ============================================================================
+# Stock Price Prediction - Neural Network ML Pipeline
+# Requirements and Dependencies
+# ============================================================================
+# Python 3.8+ required
+# Install with: pip install -r requirements.txt
+# ============================================================================
+
+# ============================================================================
+# CORE SCIENTIFIC COMPUTING
+# ============================================================================
+# Fundamental numerical and data manipulation libraries
+numpy>=1.21.0,<2.0.0              # Numerical computing, array operations
+pandas>=1.3.0,<2.0.0              # Data manipulation and analysis
+scipy>=1.7.0,<2.0.0               # Scientific computing functions
+
+# ============================================================================
+# DEEP LEARNING & NEURAL NETWORKS
+# ============================================================================
+# TensorFlow/Keras stack for neural network implementations
+tensorflow>=2.10.0,<3.0.0         # Deep learning framework (includes Keras)
+keras>=2.10.0,<3.0.0              # High-level neural network API
+
+# ============================================================================
+# MACHINE LEARNING & MODEL EVALUATION
+# ============================================================================
+# Traditional ML algorithms and evaluation metrics
+scikit-learn>=0.24.0,<2.0.0       # ML algorithms, metrics, preprocessing
+joblib>=1.0.0                     # Parallel computing and caching
+
+# ============================================================================
+# FINANCIAL DATA & TECHNICAL ANALYSIS
+# ============================================================================
+# Stock data retrieval and technical indicator calculation
+yfinance>=0.1.70                  # Download historical OHLCV data from Yahoo Finance
+ta-lib>=0.4.24                    # Technical analysis indicators (RSI, MACD, etc.)
+
+# ============================================================================
+# DATA VISUALIZATION
+# ============================================================================
+# Static and interactive plotting libraries
+matplotlib>=3.4.0,<4.0.0          # Static visualization and plotting
+seaborn>=0.11.0,<0.15.0           # Statistical data visualization
+plotly>=5.0.0,<6.0.0              # Interactive web-based visualizations
+
+# ============================================================================
+# CONFIGURATION & UTILITIES
+# ============================================================================
+# Configuration file parsing and utilities
+pyyaml>=5.4.0,<6.0.0              # YAML configuration file parsing
+python-dotenv>=0.19.0             # Environment variable management
+
+# ============================================================================
+# INTERACTIVE WEB DASHBOARD
+# ============================================================================
+# Streamlit for building interactive web applications
+streamlit>=1.10.0,<2.0.0          # Web application framework for ML dashboards
+
+# ============================================================================
+# DATA PROCESSING & FILE I/O
+# ============================================================================
+# Excel and data file handling
+openpyxl>=3.6.0                   # Excel file reading/writing (xlsx)
+pandas-excel>=0.1.0               # Excel support for pandas
+
+# ============================================================================
+# DEVELOPMENT DEPENDENCIES (Optional)
+# ============================================================================
+# Uncomment for development work only
+
+# pytest>=7.0.0                    # Unit testing framework
+# pytest-cov>=4.0.0                # Code coverage for tests
+# black>=22.0.0                    # Code formatter
+# flake8>=4.0.0                    # Linting
+# mypy>=0.950                      # Static type checking
+
+# ============================================================================
+# ADVANCED OPTIMIZATION (Optional)
+# ============================================================================
+# Uncomment for hyperparameter tuning
+
+# optuna>=3.0.0                    # Hyperparameter optimization framework
+# hyperopt>=0.2.5                  # Alternative hyperparameter optimization
+
+# ============================================================================
+# NOTES
+# ============================================================================
+#
+# TA-LIB Installation:
+#   TA-Lib requires separate installation due to C dependencies
+#
+#   Ubuntu/Debian:
+#     sudo apt-get install libta-lib0 libta-lib0-dev
+#     pip install ta-lib
+#
+#   macOS:
+#     brew install ta-lib
+#     pip install ta-lib
+#
+#   Windows:
+#     Download pre-built wheel from https://github.com/cgohlke/talib-builds
+#     pip install TA_Lib-0.4.24-cp39-cp39-win_amd64.whl
+#
+# GPU Support (Optional):
+#   For CUDA/GPU acceleration:
+#     pip install tensorflow[and-cuda]
+#
+# Version Compatibility:
+#   - TensorFlow 2.10+ requires Python 3.7+
+#   - scikit-learn 1.0+ requires Python 3.7+
+#   - Minimum tested configuration: Python 3.8.0
+#
+# Virtual Environment (Recommended):
+#   python -m venv venv
+#   source venv/bin/activate         # Linux/macOS
+#   venv\Scripts\activate            # Windows
+#   pip install -r requirements.txt
+#
+# ============================================================================

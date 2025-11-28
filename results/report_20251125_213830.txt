@@ -1,0 +1,77 @@
+================================================================================
+STOCK PRICE PREDICTION - COMPREHENSIVE BACKTEST REPORT
+================================================================================
+
+CONFIGURATION
+--------------------------------------------------------------------------------
+Tickers: ['AAPL', 'MSFT', 'GOOGL']
+Data Period: 2018-01-01 to 2025-11-25
+Sequence Length: 20
+
+MODELS TRAINED
+--------------------------------------------------------------------------------
+  • LSTM
+  • GRU
+  • Bidirectional_LSTM
+  • CNN_LSTM
+
+EVALUATION METRICS
+--------------------------------------------------------------------------------
+
+LSTM:
+  MSE: 0.003651
+  RMSE: 0.060426
+  MAE: 0.040335
+  MAPE: 0.094897
+  R2: -0.000081
+  Accuracy: 1.000000
+  Precision: 1.000000
+  Recall: 1.000000
+  F1: 1.000000
+  Directional_Accuracy: 1.000000
+
+GRU:
+  MSE: 0.003651
+  RMSE: 0.060425
+  MAE: 0.040339
+  MAPE: 0.094873
+  R2: -0.000042
+  Accuracy: 1.000000
+  Precision: 1.000000
+  Recall: 1.000000
+  F1: 1.000000
+  Directional_Accuracy: 1.000000
+
+Bidirectional_LSTM:
+  MSE: 0.003651
+  RMSE: 0.060424
+  MAE: 0.040347
+  MAPE: 0.094825
+  R2: -0.000000
+  Accuracy: 1.000000
+  Precision: 1.000000
+  Recall: 1.000000
+  F1: 1.000000
+  Directional_Accuracy: 1.000000
+
+CNN_LSTM:
+  MSE: 0.003652
+  RMSE: 0.060430
+  MAE: 0.040328
+  MAPE: 0.094945
+  R2: -0.000201
+  Accuracy: 1.000000
+  Precision: 1.000000
+  Recall: 1.000000
+  F1: 1.000000
+  Directional_Accuracy: 1.000000
+
+BACKTEST RESULTS
+--------------------------------------------------------------------------------
+Initial Capital: $10,000.00
+Final Capital: $14,193.10
+Total Return: 41.93%
+Sharpe Ratio: 0.6548
+Max Drawdown: -22.49%
+Win Rate: 48.13%
+Number of Trades: 66
